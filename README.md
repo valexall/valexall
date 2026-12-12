@@ -1,7 +1,5 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/valexall/valexall/main/portada.webp"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/valexall/valexall/main/andes-claro.webp"><img src="https://raw.githubusercontent.com/valexall/valexall/main/andes-claro.webp" alt="Valentín Arenaza · Portafolio desde Apurímac · IA aplicada, web y móvil" width="100%"></picture>
 
-[Actividad en GitHub ↓](https://github.com/valexall#js-contribution-activity)
-
 Estudio **Ingeniería Informática y Sistemas en la UNAMBA**. Desarrollo aplicaciones web y móviles y exploro cómo usar la IA en proyectos de mi entorno en Apurímac.
 
 ## Proyectos destacados
